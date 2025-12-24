@@ -1,0 +1,7 @@
+models/
+*.h5
+*.pt
+*.bin
+*.zip
+__pycache__/
+.env
